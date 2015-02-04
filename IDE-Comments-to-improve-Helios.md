@@ -10,7 +10,7 @@ Documentations is checked by default and I need to uncheck it all the time when 
 Legacy IDE:
 I decide when the documentation is presented
 
-## Helios:
+Helios:
 Category "All" is not selected by default. One has to click all the time to see methods
 Legacy IDE:
 I open a class and all needed information is visible.
